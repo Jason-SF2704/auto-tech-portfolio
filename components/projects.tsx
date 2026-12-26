@@ -44,7 +44,7 @@ const projects: Project[] = [
 
 export function Projects() {
   return (
-    <section id="projects" className="scroll-mt-16 bg-secondary">
+    <section id="projects" className="scroll-mt-16">
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-5 py-20 md:px-8 md:py-24">
         <SectionHeading
           eyebrow="Featured Projects"
@@ -65,7 +65,7 @@ export function Projects() {
 function ProjectCard({ project }: { project: Project }) {
   const Icon = project.icon
   return (
-    <article className="flex flex-col overflow-hidden rounded-xl border bg-card shadow-sm">
+    <article className="flex flex-col overflow-hidden rounded-xl border bg-card/90 shadow-lg shadow-background/60 backdrop-blur-md">
       <div className="flex items-center justify-between gap-4 bg-navy px-6 py-5 text-navy-foreground">
         <div className="flex size-12 items-center justify-center rounded-lg bg-navy-foreground/10">
           <Icon className="size-6" aria-hidden="true" />

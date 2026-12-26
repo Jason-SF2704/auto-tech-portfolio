@@ -9,6 +9,7 @@
   --font-heading: 'Archivo', 'Archivo Fallback', system-ui, sans-serif;
   --color-navy: var(--navy);
   --color-navy-foreground: var(--navy-foreground);
+  --color-blueprint: var(--blueprint);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -34,30 +35,31 @@
   --radius-2xl: calc(var(--radius) * 1.8);
 }
 
-/* Palette: navy #13233F, charcoal #2A2E35, light gray #E7E9EC, white #FFFFFF, slate #5E6672 */
+/* Palette: matte charcoal #131518, graphite surface #1C1F24, steel #E6E8EB, slate #9AA1AB, blueprint blue #7AA7DA */
 :root {
-  color-scheme: light;
-  --background: #ffffff;
-  --foreground: #2a2e35;
-  --card: #ffffff;
-  --card-foreground: #2a2e35;
-  --popover: #ffffff;
-  --popover-foreground: #2a2e35;
-  --primary: #13233f;
-  --primary-foreground: #ffffff;
-  --secondary: #e7e9ec;
-  --secondary-foreground: #2a2e35;
-  --muted: #e7e9ec;
-  --muted-foreground: #5e6672;
-  --accent: #e7e9ec;
-  --accent-foreground: #13233f;
-  --destructive: #b42318;
-  --border: #d6d9de;
-  --input: #d6d9de;
-  --ring: #13233f;
-  --navy: #13233f;
-  --navy-foreground: #ffffff;
-  --radius: 0.5rem;
+  color-scheme: dark;
+  --background: #131518;
+  --foreground: #e6e8eb;
+  --card: #1c1f24;
+  --card-foreground: #e6e8eb;
+  --popover: #1c1f24;
+  --popover-foreground: #e6e8eb;
+  --primary: #e6e8eb;
+  --primary-foreground: #131518;
+  --secondary: #272b31;
+  --secondary-foreground: #e6e8eb;
+  --muted: #272b31;
+  --muted-foreground: #9aa1ab;
+  --accent: #272b31;
+  --accent-foreground: #e6e8eb;
+  --destructive: #f04438;
+  --border: #2e333a;
+  --input: #2e333a;
+  --ring: #7aa7da;
+  --navy: #23272d;
+  --navy-foreground: #e6e8eb;
+  --blueprint: #7aa7da;
+  --radius: 0.625rem;
 }
 
 @layer base {
@@ -68,6 +70,25 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-background text-foreground font-sans;
+    @apply text-foreground font-sans;
   }
+}
+
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in oklab, var(--blueprint) 9%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--blueprint) 9%, transparent) 1px, transparent 1px),
+    linear-gradient(to right, color-mix(in oklab, var(--blueprint) 4%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--blueprint) 4%, transparent) 1px, transparent 1px);
+  background-size:
+    160px 160px,
+    160px 160px,
+    32px 32px,
+    32px 32px;
+}
+
+.matte-vignette {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, color-mix(in oklab, var(--foreground) 5%, transparent), transparent 70%),
+    radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, color-mix(in oklab, black 45%, transparent));
 }

@@ -31,7 +31,7 @@ const items: { icon: LucideIcon; title: string; detail: string }[] = [
 
 export function Skills() {
   return (
-    <section id="skills" className="scroll-mt-16 bg-background">
+    <section id="skills" className="scroll-mt-16">
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-5 py-20 md:px-8 md:py-24">
         <SectionHeading eyebrow="Skills & Certifications" title="What I bring to the shop" />
 

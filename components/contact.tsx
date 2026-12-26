@@ -25,7 +25,7 @@ const contacts: { icon: LucideIcon; label: string; value: string; href: string; 
 
 export function Contact() {
   return (
-    <section id="contact" className="scroll-mt-16 bg-navy text-navy-foreground">
+    <section id="contact" className="scroll-mt-16 text-navy-foreground">
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-5 py-20 md:px-8 md:py-24">
         <div className="flex max-w-2xl flex-col gap-3">
           <p className="text-sm font-semibold tracking-wider text-navy-foreground/60 uppercase">Contact</p>
@@ -43,7 +43,7 @@ export function Contact() {
               <a
                 href={href}
                 {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-                className="group flex h-full items-center gap-4 rounded-xl border border-navy-foreground/15 p-5 transition-colors hover:bg-navy-foreground/5"
+                className="group flex h-full items-center gap-4 rounded-xl border bg-card/90 p-5 backdrop-blur-md transition-colors hover:border-blueprint/50"
               >
                 <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-navy-foreground text-navy">
                   <Icon className="size-5" aria-hidden="true" />

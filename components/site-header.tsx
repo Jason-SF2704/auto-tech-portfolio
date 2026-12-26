@@ -6,7 +6,7 @@ const links = [
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-50 border-b border-navy-foreground/10 bg-navy text-navy-foreground">
+    <header className="sticky top-0 z-50 border-b bg-background/80 text-navy-foreground backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-8">
         <a href="#top" className="font-[family-name:var(--font-heading)] text-lg font-bold tracking-tight">
           Jason Santos
